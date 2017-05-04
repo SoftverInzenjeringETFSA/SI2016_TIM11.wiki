@@ -40,7 +40,7 @@ Go to tim11 database and choose Privileges tab.  Click Add user account.
 _User name_: EtfSI2016  
 _Password_: 2016SIEtf  
 _Re-type_: 2016SIEtf  
-_Hostname_: Local  
+_Hostname_: Local / and type localhost
 
 Click _**Go**_.
 
