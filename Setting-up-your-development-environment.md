@@ -68,7 +68,7 @@ That’s it for the backend! Try running the app in IntelliJ (upper right corner
 
 Now try the frontend:
 
-Open cmd and go to SI2016_TIM11/frontend. Type in gulp run serve and wait for something like this to appear:
+Open cmd and go to SI2016_TIM11/frontend. Type in gulp serve and wait for something like this to appear:
 
 ![End result](http://pokit.org/get/img/eb3f930844a2e5fb740ba50de9150f90.jpg)
 
